@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./assets/icon.png" type="image/x-icon">
+    <title>Mario Bros</title>
+</head>
+
+<body>
+    <div class="mascara-form"></div>
+    <div class="header">
+        <img src="./assets/logo-header.png" alt="Logo do Mario" class="menu-mario">
+
+        <nav class="menu-links">
+            <a href="#">Home</a>
+            <a href="#">Nossos Serviços</a>
+            <a href="#" class="btn-fale-conosco">Fale Conosco</a>
+        </nav>
+    </div>
+
+    <div class="caixa-mae">
+        <div class="caixa-principal">
+            <img class="logo-mario" src="./assets/logo.png" alt="Logo do Mario Bros" />
+            <p>Encanadores Mario & Luigi - Resolvendo SeuProblemas Com Estilo!</p>
+            <p>Você já se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos
+                entupidos ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia!
+                Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!</p>
+
+            <button onclick="abrirFormulario()">Entre em contato</button>
+        </div>
+
+        <div>
+            <img class="img-mario-luigi" src="./assets/mario.png" alt="Foto Mario e Luigi">
+        </div>
+    </div>
+
+    <div class="caixa-video">
+        <video src="./assets/video.mp4" autoplay muted loop></video>
+        <div class="mascara"></div>
+    </div>
+
+    <a class="link-whatsapp" href="https://w.app/pjlhry" target="_blank">
+        <img src="assets/whatsapp.png" alt="Link para o Whatsapp">
+    </a>
+
+    <form class="form-fale-conosco" action="https://formcarry.com/s/hD9lc8-7Dfv" method="POST"
+        enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nom">
+        <input placeholder="Seu telefone" type="tel" name="telefone">
+        <input placeholder="Seu email" type="email" name="email">
+        <textarea placeholder="Digite seu problema aqui..." name="uvida"></textarea>
+        <button type="submit">Pedir Orçamento</button>
+    </form>
+</body>
+<script src="scripts.js"></script>
+
+</html>
+
+
+<!--
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-mario {
+    height: 200px;
+}
+
+button {
+    color: white;
+    background-color: #c51111;
+    border-radius: 3px;
+    border: none;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin-top: 30px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.img-mario-luigi {
+    height: 500px;
+}
+
+body {
+    height: 100vh;
+}
+
+.caixa-mae {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+}
+
+.caixa-principal {
+    width: 40%;
+    color: white;
+    text-align: justify;
+}
+
+.caixa-video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%); 
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+    position: fixed;
+}
+
+.header img {
+    height: 60px;
+
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.link-whatsapp img {
+    height: 60px;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.link-whatsapp img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+.header a:hover {
+    transform: scale(0.9);
+    filter: brightness(1.1);
+    color: #c51111;
+    transition: .5s ease;
+}
+
+button:hover {
+    opacity: 0.6;
+    transform: scale(1.1);
+    filter: brightness(1.1);
+    transition: .5s ease;
+}
+
+.form-fale-conosco {
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    position: fixed;
+    left: -300px;
+    top: 30%;
+    padding: 20px;
+    border-radius: 10px;
+    transition: left 1s ease-in-out;
+}
+
+input {
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+}
+
+textarea {
+    width: 270px;
+    height: 100px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+}
+
+.mascara-form {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-in-out;
+}
+
+const form = document.querySelector(".form-fale-conosco")
+const mascara = document.querySelector(".mascara-form")
+const botaoFaleConosco = document.querySelector(".btn-fale-conosco")
+
+function abrirFormulario() { 
+    form.style.left = "50%"
+    form.style.transform = "translateX(-50%)"
+    mascara.style.visibility = "visible"
+}
+
+function fecharFormulario() {
+  form.style.left = "-300px"
+  form.style.transform = "translateX(0)"
+  mascara.style.visibility = "hidden"
+}
+// Clique na máscara fecha o formulário
+mascara.addEventListener("click", fecharFormulario)
+
+// Impede o clique dentro do form de fechar
+form.addEventListener("click", (event) => {
+  event.stopPropagation()
+})
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    fecharFormulario()
+  }
+})
+
+botaoFaleConosco.addEventListener("click", (event) => {
+  event.preventDefault() // impede o # de subir a página
+  abrirFormulario()
+}) 
+-->

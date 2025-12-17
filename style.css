@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-mario {
+    height: 200px;
+}
+
+button {
+    color: white;
+    background-color: #c51111;
+    border-radius: 3px;
+    border: none;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin-top: 30px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.img-mario-luigi {
+    height: 500px;
+}
+
+body {
+    height: 100vh;
+}
+
+.caixa-mae {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+}
+
+.caixa-principal {
+    width: 40%;
+    color: white;
+    text-align: justify;
+}
+
+.caixa-video {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+    position: fixed;
+}
+
+.header img {
+    height: 60px;
+
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu-links {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-mario {
+    cursor: pointer;
+}
+
+.link-whatsapp img {
+    height: 60px;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.link-whatsapp img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+.header a:hover {
+    transform: scale(0.9);
+    filter: brightness(1.1);
+    color: #c51111;
+    transition: .5s ease;
+}
+
+button:hover {
+    opacity: 0.6;
+    transform: scale(1.1);
+    filter: brightness(1.1);
+    transition: .5s ease;
+}
+
+.form-fale-conosco {
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    position: fixed;
+    left: -300px;
+    top: 30%;
+    padding: 20px;
+    border-radius: 10px;
+    transition: left 1s ease-in-out;
+}
+
+input {
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+}
+
+textarea {
+    width: 270px;
+    height: 100px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+}
+
+.mascara-form {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-in-out;
+}
+
+@media screen and (max-width: 1000px) {
+    p {
+        display: none;
+    }
+
+    .caixa-mae {
+        flex-direction: column;
+        padding: 5px;
+    }
+
+    .caixa-principal {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .img-mario-luigi {
+        width: 70vw;
+        height: auto;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        margin: 10px;
+        position: relative;
+    }
+
+    /* ESCONDE OS LINKS */
+    .menu-links {
+        display: none;
+        flex-direction: column;
+        background-color: rgba(0, 0, 0, 0.85);
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+        gap: 10px;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    /* MOSTRA QUANDO ATIVO */
+    .menu-links.ativo {
+        display: flex;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .menu-links a {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .menu-mario {
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .menu-mario:hover {
+        transform: scale(1.1);
+        filter: brightness(1.1);
+    }
+
+}
