@@ -2,7 +2,7 @@
 
 Projeto Front-End desenvolvido com foco em **responsividade**, **experiência do usuário (UX)** e **interações visuais modernas**, inspirado no universo do Mario Bros.
 
-🔗 **[Acesse o projeto](https://joao-robertoo.github.io/projeto-mario-bros/)**
+🔗 **[Acesse o projeto](https://joao-robertoo.github.io/projeto-mario-encanador/)**
 ---
 
 ## 📌 Sobre o Projeto
