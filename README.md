@@ -12,7 +12,7 @@ Este projeto foi criado com o objetivo de aplicar, na prática, conceitos fundam
 O layout foi pensado para ser simples, intuitivo e visualmente agradável, proporcionando uma boa experiência tanto no **desktop** quanto no **mobile**.
 
 ---
-<img src="https://github.com/joao-robertoo/projeto-mario-bros/blob/main/assets/Responsivo.gif?raw=true"/>
+<img src="https://github.com/joao-robertoo/projeto-mario-encanador/blob/main/assets/Responsivo.gif?raw=true"/>
 
 ## 🚀 Tecnologias Utilizadas
 
